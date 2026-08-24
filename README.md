@@ -754,4 +754,3 @@ Input → Gateway (auth/validate) → Safety (input) → Intent → Memory recal
 → Approvals → Deliver → Feedback → Memory write → Eval log → Learn
 ```
 
-This platform is advanced because it is not a model demo — it is a **complete production-grade AI system** demonstrating LLMs, RAG, agents, multimodal perception, memory, RL, safety, evaluation, and MLOps in one coherent architecture.
